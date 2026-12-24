@@ -78,11 +78,8 @@
                     </a>
                 </nav>
 
-                <!-- Actions: Booking CTA & Admin Link -->
+                <!-- Actions: Booking CTA -->
                 <div class="hidden sm:flex items-center gap-3">
-                    <a href="/admin" class="text-xs font-semibold px-3.5 py-2 text-slate-700 hover:text-emerald-700 border border-slate-200 hover:border-emerald-500 hover:bg-emerald-50/40 rounded-xl transition" title="Manajemen Produk & Pesanan">
-                        Panel Admin
-                    </a>
                     <a href="{{ route('booking.create') }}" class="inline-flex items-center px-4 py-2.5 bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-bold rounded-xl border border-emerald-600 hover:border-emerald-700 shadow-md shadow-emerald-600/25 hover:shadow-lg hover:shadow-emerald-600/35 transition active:scale-95">
                         Pesan Sekarang
                     </a>
@@ -105,9 +102,6 @@
             <div class="pt-3 border-t border-slate-100 flex flex-col gap-2">
                 <a href="{{ route('booking.create') }}" class="w-full text-center px-4 py-3 bg-emerald-600 text-white font-bold rounded-xl shadow-md border border-emerald-600 hover:bg-emerald-700 transition">
                     Pesan Sewa Sekarang
-                </a>
-                <a href="/admin" class="w-full text-center px-4 py-2.5 bg-slate-100 text-slate-700 font-semibold rounded-xl text-sm border border-slate-200 hover:border-emerald-500 hover:text-emerald-700 transition">
-                    Panel Admin (Filament)
                 </a>
             </div>
         </div>
@@ -229,15 +223,10 @@
                 </div>
             </div>
 
-            <!-- Bottom Copyright & Filament Link -->
+            <!-- Bottom Copyright -->
             <div class="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500 gap-4">
                 <p>&copy; {{ date('Y') }} NusantaraRent. Semua Hak Dilindungi Undang-Undang.</p>
                 <div class="flex items-center gap-4">
-                    <a href="/admin" class="hover:text-emerald-400 transition flex items-center gap-1">
-                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg>
-                        <span>Login Admin Filament</span>
-                    </a>
-                    <span>•</span>
                     <a href="{{ route('info.index') }}" class="hover:text-emerald-400 transition">Kebijakan Privasi</a>
                     <span>•</span>
                     <a href="{{ route('info.index') }}" class="hover:text-emerald-400 transition">Syarat Layanan</a>

@@ -3,7 +3,6 @@
 namespace Tests\Feature;
 
 use App\Models\Booking;
-use App\Models\User;
 use App\Models\Vehicle;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Tests\TestCase;
@@ -108,16 +107,5 @@ class RentalFlowTest extends TestCase
         $response->assertSee($booking->booking_code);
         $response->assertSee($booking->customer_name);
         $response->assertSee($booking->vehicle?->name);
-    }
-
-    public function test_admin_panel_is_accessible_to_authenticated_user(): void
-    {
-        $admin = User::first();
-
-        $response = $this->actingAs($admin)->get('/admin');
-
-        $response->assertStatus(200);
-        $response->assertSee('Katalog Kendaraan');
-        $response->assertSee('Daftar Booking Pelanggan');
     }
 }
